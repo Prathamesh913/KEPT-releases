@@ -1,2 +1,6 @@
-# KEPT-releases
-Public release binaries and FlareStore/AltStore source feed for KEPT.
+# KEPT Releases
+
+Public FlareStore / AltStore source feed and release IPAs for KEPT.
+
+- Source URL: `https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/apps.json`
+- Latest: `1.2.2 (74)`

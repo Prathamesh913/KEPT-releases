@@ -1,0 +1,41 @@
+{
+  "name": "KEPT",
+  "identifier": "com.kept.releases",
+  "subtitle": "Personal archive for books, music, movies and games.",
+  "description": "Official FlareStore and AltStore release feed for KEPT. Everything is stored locally on your device.",
+  "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/apps.json",
+  "tintColor": "C6FF4D",
+  "apps": [
+    {
+      "name": "KEPT",
+      "bundleIdentifier": "com.kept.app.ios",
+      "developerName": "Prathamesh Jadhav",
+      "subtitle": "Your things. Your collection. Your story.",
+      "localizedDescription": "KEPT is a local-first personal collection tracker for books, music, movies and games. No account, no cloud, no analytics.",
+      "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
+      "tintColor": "C6FF4D",
+      "category": "utilities",
+      "size": 13918787,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "KEPT uses the camera only to scan a book barcode when you ask it to, so the ISBN can be looked up without typing. Nothing is recorded or uploaded from the camera."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "74",
+          "date": "2026-12-03",
+          "localizedDescription": "New interactive onboarding with real covers across Books, Music, Movies, and Games.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.2.2-b74/KEPT.ipa",
+          "size": 13918787,
+          "sha256": "6c8ffd12be27ca98f2b17c87bdf318643cd1a3855f7f3b5c528c4e963b2e0dac",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
