@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 13918787,
+      "size": 13931795,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "75",
+          "date": "2026-12-03",
+          "localizedDescription": "Import exported KEPT JSON directly from Data & Export and improved iCloud/Files reading.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.2.2-b75/KEPT.ipa",
+          "size": 13931795,
+          "sha256": "a157a5b46975544da1ccdd84351a06bcd7d81acd06803b5f5033d97ac06be176",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.2",
           "buildVersion": "74",
