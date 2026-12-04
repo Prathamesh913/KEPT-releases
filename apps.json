@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 13912323,
+      "size": 13968235,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.6",
+          "buildVersion": "79",
+          "date": "2026-12-04",
+          "localizedDescription": "Add resilient fast-timeout cover loading, unreachable-host circuit breaker, and Apple Books/iTunes cover and search fallbacks when Open Library or Internet Archive hosts fail or time out.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.2.6-b79/KEPT.ipa",
+          "size": 13968235,
+          "sha256": "5333b519a2cbe2199cd5f668348b194e4a3ead20beacf4c0fde926e1a53692cb",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.5",
           "buildVersion": "78",
