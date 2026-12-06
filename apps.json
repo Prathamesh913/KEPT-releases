@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 16109523,
+      "size": 16388595,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.8",
+          "buildVersion": "81",
+          "date": "2026-12-06",
+          "localizedDescription": "KEPT 1.2.8 (81) — local-first personal collection tracker for books, music, movies and games.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.2.8-b81/KEPT.ipa",
+          "size": 16388595,
+          "sha256": "332cdaebd7cb2154b5694c85de8b50204e7c035301f25754724c7ff1b8f513d1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.7",
           "buildVersion": "80",
