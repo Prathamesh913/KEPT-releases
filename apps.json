@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 16388595,
+      "size": 16592939,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.9",
+          "buildVersion": "82",
+          "date": "2026-12-08",
+          "localizedDescription": "Plainer copy throughout, a separate Grid/Compact/List layout for each collection, quick add to library in search results, and a fix for longer movie titles such as The Divergent Series: Insurgent.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.2.9-b82/KEPT.ipa",
+          "size": 16592939,
+          "sha256": "b706083da6e75f58527e0237bc255319c5da0cc1b128b0c4b6c3649a6a09990e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.8",
           "buildVersion": "81",
