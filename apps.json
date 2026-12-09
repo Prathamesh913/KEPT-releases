@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 16592939,
+      "size": 17380194,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "83",
+          "date": "2026-12-09",
+          "localizedDescription": "TV Shows join the shelf, a home screen widget shows what you keep and what you want, copy edits take one tap, and Allo is now the typeface.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.3.0-b83/KEPT.ipa",
+          "size": 17380194,
+          "sha256": "d5382375cf303d767dd7e4dfbbd9a3b2ae6941994f39e8e572f0c0209f0239c3",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.9",
           "buildVersion": "82",
