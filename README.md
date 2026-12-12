@@ -3,4 +3,4 @@
 Public FlareStore / AltStore source feed and release IPAs for KEPT.
 
 - Source URL: `https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/apps.json`
-- Latest: `1.3.2 (85)`
+- Latest: `1.3.3 (86)`
