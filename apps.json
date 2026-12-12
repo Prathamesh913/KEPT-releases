@@ -16,7 +16,7 @@
       "iconURL": "https://raw.githubusercontent.com/Prathamesh913/KEPT-releases/main/icon.png",
       "tintColor": "C6FF4D",
       "category": "utilities",
-      "size": 17410322,
+      "size": 17471682,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -24,6 +24,16 @@
         }
       },
       "versions": [
+        {
+          "version": "1.3.4",
+          "buildVersion": "87",
+          "date": "2026-12-12",
+          "localizedDescription": "KEPT 1.3.4 (87) — faster library on large collections: incremental search index, one query pass per keystroke with a 120 ms debounce, cheaper recovery-point saves (metadata-based pruning, throttled automatic backups), and precomputed sort keys.",
+          "downloadURL": "https://github.com/Prathamesh913/KEPT-releases/releases/download/v1.3.4-b87/KEPT.ipa",
+          "size": 17471682,
+          "sha256": "d76bbf5312d520c5cc361e20197120bcad70c30bdf0c5e6ce73ba3ed4fd9a370",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.3.3",
           "buildVersion": "86",
